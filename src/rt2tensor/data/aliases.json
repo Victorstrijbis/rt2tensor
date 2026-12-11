@@ -1,0 +1,139 @@
+{
+    "PTV_High": [
+        "PTV1-BOOST", "PTVPHIGH", "PTVHIGH", "PTV1-C1", "PTV1 BOOST",
+        "PTV B 7000", "PTV B", "PTV_7000", "PTV_B_70", "PTV-70Gy", "PTV_B_80Gy",
+        "PTV_High", "PTV7000", "PTV B7000", "PTV 70", "PTV-BOOST",
+        "PTVB 7000", "PTV BOOST", "PTV70", "PTV_70"
+    ],
+    "PTV_Low": [
+        "PTV1-ELECTIEF", "PTV-C1 ELECTIEF", "PTV1-C1 ELECT", "PTV1-ELEKTIEF",
+        "PTV1 ELEKTIEF", "PTVLow", "PTV_Low", "PTV 5425", "PTV E 5425",
+        "PTV5425", "PTV1ELEKTIEF", "PTV ELECTIEF", "PTV1 ELECT",
+        "PTV1ELECTIEF", "PTV_5425", "PTV50", "PTV_50", "PTV 50"
+    ],
+    "PTV_Total": ["PTV_Total"],
+    "Parotid_L": [
+        "Parotid_L", "Y-PAROTIS LI", "PAROTIS_LI", "GLAND PAROTIS LI",
+        "PAROTIS LI", "X-PAROTIS LI", "PG_L", "PGL"
+    ],
+    "Parotid_R": [
+        "Parotid_R", "Y-PAROTIS RE", "PAROTIS_RE", "GLAND PAROTIS RE",
+        "PAROTIS RE", "X-PAROTIS RE", "PG_R", "PGR"
+    ],
+    "Parotid": ["Parotids", "Parotid", "PGs"],
+    "Submandibular_L": [
+        "Submandibular_L", "Submand_L", "Y-SUBMAN LI", "Y-SUBMAN_LI",
+        "SUB MAND. LI", "Glnd_Submand_L", "SUBMAND. LI", "GL SUBMAND LI"
+    ],
+    "Submandibular_R": [
+        "Submandibular_R", "Submand_R", "Y-SUBMAN RE", "Y-SUBMAN_RE",
+        "SUB MAND. RE", "Glnd_Submand_R", "SUBMAND. RE", "GL SUBMAND RE"
+    ],
+    "Submandibular": ["Submandibular", "Submandibulars", "SMG", "SMGs"],
+    "Lacrimal_L": [
+        "LacrimalGland_L", "Lacrimal_L", "Lacrimal gland L", "LacrimalGlandL"
+    ],
+    "Lacrimal_R": [
+        "LacrimalGland_R", "Lacrimal_R", "Lacrimal gland R", "LacrimalGlandR"
+    ],
+    "Carotid_CL": [
+        "Carotid_CL"
+    ],
+    "Carotid_IL": [
+        "Carotid_IL"
+    ],
+    "ConstrictorInf": [
+        "ConstrictorInf"
+    ],
+    "ConstrictorMid": [
+        "ConstrictorMid"
+    ],
+    "Cradle": [
+        "Cradle"
+    ],
+    "CricoidCartilage": [
+        "CricoidCartilage"
+    ],
+    "CricopharyngealMuscle": [
+        "CricopharyngealMuscle"
+    ],
+    "Lacrimal": ["LacrimalGlands", "LacrimalGland", "Lacrimal", "Lacrimals"],
+    "Eye_L": ["Eye_L", "Eyeball_L", "Globe_L", "OcularGlobe_L"],
+    "Eye_R": ["Eye_R", "Eyeball_R", "Globe_R", "OcularGlobe_R"],
+    "Eye":   ["Eyes", "Eye", "Eyeballs"],
+    "Lens_L": ["Lens_L", "CristallinL"],
+    "Lens_R": ["Lens_R", "CristallinR"],
+    "Lens":   ["Lenses", "Lens"],
+    "OpticNerve_L": [
+        "OpticNerve_L", "Optic_Nerve_L", "N_Opticus_L", "OpticNerv_L"
+    ],
+    "OpticNerve_R": [
+        "OpticNerve_R", "Optic_Nerve_R", "N_Opticus_R", "OpticNerv_R"
+    ],
+    "OpticNerve": ["OpticNerves", "OpticNerve", "Optic Nerves"],
+    "Cochlea_L": ["Cochlea_L"],
+    "Cochlea_R": ["Cochlea_R"],
+    "Cochlea":   ["Cochleae", "Cochlea"],
+    "Hippocampus_L": ["Hippocampus_L"],
+    "Hippocampus_R": ["Hippocampus_R"],
+    "Hippocampus":   ["Hippocampi", "Hippocampus"],
+    "Esophagus": [
+        "Esophagus", "Z-ESOPHAGUS", "Z-OESOPHAGUS", "OESOPHAGUS",
+        "OESOFAGUS", "Z-oesophagus"
+    ],
+    "EsophagealSphincterUpper": [
+        "U_EsophSphinc", "X-UES", "UES", "UpperEsophagealSphincter", "Esophagus_U"
+    ],
+    "OralCavity": [
+        "OralCavity", "Z-MONDHOLTE", "MONDHOLTE", "Cavity_Oral",
+        "ORAL CAVITY", "ORALCAVITY"
+    ],
+    "Pharynx": [
+        "Pharynx", "PharynxConst", "Pharynx_Const", "Constrictor", "PharyConst"
+    ],
+    "LarynxUpper": [
+        "LarynxUpper", "X-LARYNX UPPER", "X-LARYNX UPPER.", "X-LARYNX upper"
+    ],
+    "LarynxLower": [
+        "LarynxLower", "X-LARYNX LOWER", "X-LARYNX LOWER.", "X-LARYNX lower"
+    ],
+    "Larynx": ["Larynx", "LarynxGSL"],
+    "SpinalCord": [
+        "SpinalCord", "MYELUM", "Spinal_Cord"
+    ],
+    "Brainstem": ["BrainStem", "HERSENSTAM"],
+    "Brain": ["Brain", "Cerebrum"],
+    "Chiasm": [
+        "Chiasm", "OpticChiasm", "Optic_Chiasm", "ChiasmaOpticum"
+    ],
+    "Cricopharynx": ["Cricopharynx", "Cricopharyn", "X-CRICOPH"],
+    "PCM_I": [
+        "PCM_I", "PharynxConst_I", "X-PCM INF", "X-PCM INF.", "PCM_inferior"
+    ],
+    "PCM_M": [
+        "PCM_M", "PharynxConst_M", "X-PCM MED", "X-PCM MED.",
+        "PCM_middle", "PCM_medior"
+    ],
+    "PCM_S": [
+        "PCM_S", "PharynxConst_S", "X-PCM SUP", "X-PCM SUP.", "PCM_superior"
+    ],
+    "PCM_Total": ["PCM_Total"],
+    "Thyroid": [
+        "Thyroid", "Z-THYROID", "SCHILDKLIER", "Z-SCHILDKLIER", "Y-SCHILDKLIER"
+    ],
+    "Trachea": ["Trachea", "Z-TRACHEA"],
+    "Mandible": [
+        "Mandible", "Bone_Mandible", "BoneMandible", "Mandible bone",
+        "MANDIBULA"
+    ],
+    "Pituitary": [
+        "Pituitary", "PituitaryGland", "Gland_Pituitary", "Hypophysis", "Pituitary Gland",
+        "PituitaryGlnd", "Pituitary Glnd"
+    ],
+    "Lips": ["Lips", "Lip"],
+    "Sublingual": ["Sublingual", "SublingualGland", "Sublingual Gland"],
+    "Lung_L": ["Lung_L"],
+    "Lung_R": ["Lung_R"],
+    "Lung": ["Lung","Lungs"],
+    "Body": ["Body", "BODY", "body"]
+}

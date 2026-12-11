@@ -1,0 +1,56 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rt2tensor"
+dynamic = ["version"]
+description = "Bidirectional radiotherapy DICOM (CT, RTSTRUCT, RTDOSE, RTPLAN) to tensor conversion with configurable structure mapping"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Victor I.J. Strijbis" }]
+keywords = ["radiotherapy", "DICOM", "DICOM-RT", "RTSTRUCT", "RTPLAN", "deep learning", "NIfTI"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Operating System :: OS Independent",
+    "Intended Audience :: Science/Research",
+    "Topic :: Scientific/Engineering :: Medical Science Apps.",
+]
+dependencies = [
+    "numpy>=1.24",
+    "scipy>=1.10",
+    "matplotlib>=3.7",
+    "pandas>=2.0",
+    "pydicom>=3.0",
+    "nibabel>=5.0",
+    "scikit-image>=0.21",
+]
+
+[project.optional-dependencies]
+test = ["pytest>=7"]
+
+[project.scripts]
+rt2tensor-precheck  = "rt2tensor.cli.precheck:main"
+rt2tensor-dcm2t  = "rt2tensor.cli.dcm2t:main"
+rt2tensor-t2dcm  = "rt2tensor.cli.t2dcm:main"
+rt2tensor-inspect   = "rt2tensor.cli.inspect_tensors:main"
+rt2tensor-compare   = "rt2tensor.cli.compare_dicom:main"
+
+[project.urls]
+Homepage = "https://github.com/victorstrijbis/rt2tensor"
+Issues   = "https://github.com/victorstrijbis/rt2tensor/issues"
+
+[tool.setuptools.dynamic]
+version = { attr = "rt2tensor.__version__" }
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+rt2tensor = ["data/*.json"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

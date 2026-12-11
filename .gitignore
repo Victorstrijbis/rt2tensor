@@ -1,0 +1,50 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+*.whl
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+# --- Environments ---
+.venv/
+venv/
+env/
+torch-venv/
+.python-version
+
+# --- Editors / OS ---
+.vscode/
+.idea/
+.spyproject/
+.DS_Store
+Thumbs.db
+.ipynb_checkpoints/
+
+# --- Patient data and conversion output (never commit) ---
+*.dcm
+*.DCM
+*.nii
+*.nii.gz
+*.npz
+*.npy
+*_serialized/
+*_reverse/
+00-meta.json
+
+# --- Reports, logs and analysis results ---
+*_integrity_report.json
+*_structure_inventory.json
+*_unmapped*.json
+00_compare*/
+*.log
+*.csv
+
+!src/rt2tensor/data/*.json
+*.bak

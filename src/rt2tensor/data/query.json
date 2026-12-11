@@ -1,0 +1,40 @@
+{
+    "_instructions": [
+        "Edit the 'structures' list to specify which structures to request during conversion.",
+        "Structure names must match the aliases defined in aliases.json.",
+        "Structures absent in a given patient are safely ignored — no errors are raised.",
+        "Run 2-structure_inventory.py first to see which structures are available in your dataset."
+    ],
+    "structures": [
+        "PTV_High", "PTV_Low", "PTV_Total",
+        "Parotid_L", "Parotid_R",
+        "Submandibular_L", "Submandibular_R",
+        "Lacrimal_L", "Lacrimal_R",
+        "Carotid_CL", "Carotid_IL", 
+        "ConstrictorInf", "ConstrictorMid",
+        "Cradle",
+        "CricoidCartilage", "CricopharyngealMuscle",
+        "Eye_L", "Eye_R",
+        "Lens_L", "Lens_R",
+        "OpticNerve_L", "OpticNerve_R",
+        "Cochlea_L", "Cochlea_R",
+        "Hippocampus_L", "Hippocampus_R",
+        "OralCavity",
+        "Pharynx",
+        "LarynxUpper", "LarynxLower", "Larynx",
+        "Cricopharynx",
+        "PCM_S", "PCM_M", "PCM_I", "PCM_Total",
+        "Esophagus", "EsophagealSphincterUpper",
+        "SpinalCord",
+        "Brainstem", "Brain",
+        "Chiasm",
+        "Pituitary",
+        "Thyroid",
+        "Trachea",
+        "Mandible",
+        "Lips",
+        "Sublingual",
+        "Lung",
+        "Body"
+    ]
+}
